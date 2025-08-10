@@ -8,6 +8,7 @@ class GitDemoApplicationTests {
 
 	@Test
 	void contextLoads() {
+		System.err.println("hello git");
 	}
 
 }
